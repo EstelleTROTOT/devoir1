@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" /> 
+    <title>Bienvenue sur ma page web</title>
+    <link rel="stylesheet" href="Assets/css/style.css">
+</head>
+<body>
+<div>
+    <h1> Contactez-moi!</h1>
+    <p>Un premier<strong> paragraphe</strong></p>
+    <p id="presentation"> Ceci est un paragraphe de présentation, demandé dans notre premier devoir.</p></div>
+    <div class="contact-container">
+    <img class="icone-gauche" src="images/inbox-email-icon-260nw-6783187991.jpg" alt="icône de mail">
+<form>
+        <!-- SELECTOR MEN/WOMEN-->
+        <label for="selectionnez votre genre"> Selectionnez votre genre</label> <br>
+        <select>
+        <option value="Homme">Homme</option>
+        <option value="Femme">Femme</option>
+        <option value="Non binaire">Non binaire</option>
+        </select>
+        <br>
+        <!-- TEXT FIELD-->
+    <div class="Formulaires">
+    <label for="Nom">Nom</label><input type="text"><br>
+    <label for="Email">Email</label><input type="email"><br>
+    <label for="Laissez votre message"> Laissez votre message</label><textarea id="message"></textarea>
+    </div>
+        <!-- CHECKBOX-->
+<label>
+    <input type="checkbox" name="newsletter">
+    S’abonner à la newsletter
+</label>
+
+<br><br>
+
+<!-- 3 RADIO BUTTONS  -->
+<p>Etes vous satisfait de notre formulaire de contact ?</p>
+<label>
+    <input type="radio" name="satisfait" value="A">
+    Totalement
+</label><br>
+
+<label>
+    <input type="radio" name="non satisfait" value="B">
+    Pas du tout
+</label><br>
+
+<label>
+    <input type="radio" name="ça peut aller" value="C">
+    Bof
+</label><br><br>
+
+<!-- SUBMIT BUTTON -->
+<input type="submit" value="Envoyer">
+</form>
+    <h2>Ma To-Do List</h2>
+
+    <!-- Formulaire -->
+    <form id="todolist">
+        <input type="text" id="task" placeholder="Ajouter une tâche" required>
+        <button type="submit">Ajouter</button>
+    </form>
+
+    <!-- Liste -->
+    <ul id="taskList"></ul>
+
+<!-- FOOTER-->
+<footer>
+    <p> Fait par Estelle TROTOT en 2025 &copy;</p>
+
+</footer>
+<script src="Assets/js/main.js"></script>
+</body>
+</html>
